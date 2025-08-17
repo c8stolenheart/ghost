@@ -150,7 +150,7 @@ def format_multi_results(data: dict) -> str:
         if not isinstance(result, dict):
             continue
         valid_count += 1
-        output.append(f"========[ DOXXED RECORD #{valid_count} ]========")
+        output.append(f"========[ GHOST RECORD #{valid_count} ]========")
         
         fields = {
             "Mobile Number": result.get("Mobile Number", "Not Available"),
@@ -298,7 +298,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
          InlineKeyboardButton("Vehicle Info", callback_data='vehicle_info')]   # ✅ Vehicle Info option  
     ]  
     await update.message.reply_text("Select search type:", reply_markup=InlineKeyboardMarkup(keyboard))  
-    await update.message.reply_text("OSINT Bot by @ransomxrend3ro")
+    await update.message.reply_text("Bot By @David_Abraham_Op")
 
 async def handle_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user_id = update.callback_query.from_user.id
